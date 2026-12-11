@@ -78,6 +78,18 @@ export const experience = [
 
 export const projects = [
   {
+    name: "Orbit",
+    date: "Sep 2026",
+    description:
+      "Multi-user progressive web app for tracking workouts, coursework, water intake, and calendar events, with friends and real-time sharing.",
+    bullets: [
+      "Built and deployed a multi-user progressive web app for tracking workouts, coursework, water intake, and calendar events, using a tool-registry architecture so new trackers need no changes to shared code.",
+      "Implemented a friends system with per-tool, opt-in data sharing and real-time updates via Convex reactive queries, centralizing authorization in one server-side check so no query can leak private data.",
+      "Engineered a deterministic natural-language quick-add parser (e.g., \"bench 3x8 135\") verified by a 29-case test suite, chosen over an LLM to keep it instant, free, and testable.",
+    ],
+    tech: ["Next.js", "TypeScript", "Convex", "Clerk", "Tailwind CSS"],
+  },
+  {
     name: "EducaNation",
     date: "Dec 2025",
     description:
@@ -148,6 +160,8 @@ export const skills = {
   "Technologies / Frameworks": [
     "Node.js",
     "React",
+    "Next.js",
+    "Convex",
     "Spring Boot",
     "SQL Databases",
     ".NET 8",
